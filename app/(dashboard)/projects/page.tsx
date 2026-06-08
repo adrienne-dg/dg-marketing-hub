@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { SEED_PROJECTS } from '@/lib/seed';
 import { getTasks } from '@/lib/kv';
 import Link from 'next/link';
